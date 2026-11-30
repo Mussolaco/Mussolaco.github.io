@@ -2,24 +2,16 @@
 
 /*COLOR PARA TODOS LOS HTML*/
 body{
-    background: lightblue;
+    background-image: url(/images/FA.jpg); /* Ajusta la ruta si está en una carpeta, ej. "img/FA.jpg" */
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; /* Mantiene el fondo fijo al hacer scroll */
+  min-height: 100vh;
 }
 /*FIN COLOR PARA TODOS LOS HTML*/
 
 /*index.html PRINCIPAL*/
-h1.tle{
-    background-color: rgb(100, 126, 134);
-    color: lightblue;
-    text-align: center;
-}
 
-a{
-    
-}
 
-.tle2{
-    color: ;
-    width: 25%;
-    text-align: center;
-}
 /*index.html PRINCIPAL*/
